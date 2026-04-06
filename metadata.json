@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Automator",
+  "description": "Automate video creation, SEO metadata, and voiceover from a single idea.",
+  "requestFramePermissions": ["microphone"]
+}
